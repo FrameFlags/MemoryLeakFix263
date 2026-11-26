@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-2.1-only"
+displayTest="IGNORE_SERVER_VERSION"
+
+[[mods]]
+modId="memoryleakfix"
+version="1.0.0"
+displayName="Memory Leak Fix — Itamio Modern Port"
+authors="Itamio, FX (PR0CESS)"
+description="""
+Fixes multiple memory leaks, both client-side and server-side. Unofficial modern port of Memory Leak Fix by FX (LGPL-2.1-only).
+"""
+
+[[dependencies.memoryleakfix]]
+modId="neoforge"
+mandatory=true
+versionRange="[1,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.memoryleakfix]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
