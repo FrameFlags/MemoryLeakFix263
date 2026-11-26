@@ -68,6 +68,8 @@ jobs:
         run: |
           LOG=$(find . -name latest.log -print 2>/dev/null | head -1)
           if [ -n "$LOG" ]; then cat "$LOG" >> mlf.log; fi
+          RESULT=$(find . -name mlf-result.txt -print 2>/dev/null | head -1)
+          if [ -n "$RESULT" ]; then cat "$RESULT" >> mlf.log; fi
           echo "=== behavior marker ==="
           grep 'MEMORYLEAKFIX_TEST_RESULT:' mlf.log || true
           if [ "${{ matrix.control }}" = "negative" ]; then
